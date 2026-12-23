@@ -93,7 +93,7 @@ const MENU_ITEMS = [
     name: "Org Chart",
     icon: Network, 
     path: "/org-chart",
-    allowedRoles: ["admin", "hr", "manager"],
+    allowedRoles: ["admin", "hr"],
   },
   {
     name: "Announcements",
@@ -105,7 +105,7 @@ const MENU_ITEMS = [
     name: "Offer Letters",
     icon: FileSignature,
     path: "/offer-letters",
-    allowedRoles: ["admin", "hr", "manager"],
+    allowedRoles: ["admin", "hr"],
   },
   {
     name: "Settings",
